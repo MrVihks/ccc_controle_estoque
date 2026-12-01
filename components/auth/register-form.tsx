@@ -125,7 +125,7 @@ export function RegisterForm({ isSupabaseConfigured }: { isSupabaseConfigured: b
   return (
     <Card className="shadow-sm">
       <CardHeader>
-        <CardTitle className="text-xl">Criar conta profissional</CardTitle>
+        <CardTitle className="text-xl">Criar conta</CardTitle>
         <CardDescription>
           Cadastre seu acesso para iniciar o controle do seu estoque.
         </CardDescription>
@@ -158,10 +158,10 @@ export function RegisterForm({ isSupabaseConfigured }: { isSupabaseConfigured: b
               <Input id="crn" placeholder="CRN-3 12345" {...register('crn')} />
             </div>
             <div className="space-y-1.5">
-              <Label htmlFor="clinicName">Consultório / Clínica</Label>
+              <Label htmlFor="clinicName">Associação</Label>
               <Input
                 id="clinicName"
-                placeholder="Espaço NutriVida"
+                placeholder="Casa Cajuru"
                 {...register('clinicName')}
               />
             </div>
@@ -172,7 +172,7 @@ export function RegisterForm({ isSupabaseConfigured }: { isSupabaseConfigured: b
             <Input
               id="email"
               type="email"
-              placeholder="dra.julia@clinica.com.br"
+              placeholder="exemplo@exemplo.com.br"
               autoComplete="email"
               {...register('email')}
             />

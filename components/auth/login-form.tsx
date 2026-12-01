@@ -122,7 +122,7 @@ export function LoginForm({ isSupabaseConfigured }: { isSupabaseConfigured: bool
             <Input
               id="email"
               type="email"
-              placeholder="dra.julia@clinica.com.br"
+              placeholder="exemplo@exemplo.com.br"
               autoComplete="email"
               {...register('email')}
             />
@@ -169,7 +169,7 @@ export function LoginForm({ isSupabaseConfigured }: { isSupabaseConfigured: bool
               href="/register"
               className="font-medium text-primary hover:underline"
             >
-              Criar conta profissional
+              Criar conta
             </Link>
           </p>
         </CardFooter>

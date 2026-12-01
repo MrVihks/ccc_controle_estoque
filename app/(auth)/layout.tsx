@@ -13,10 +13,10 @@ export default function AuthLayout({
         </div>
         <div>
           <span className="text-xl font-bold tracking-tight text-foreground">
-            NutriEstoque
+            ECD Estoque
           </span>
           <p className="text-xs text-muted-foreground">
-            Gestão de estoque e validades para nutrição
+            Gestão de estoque e validades para o Grupo ECD
           </p>
         </div>
       </div>
