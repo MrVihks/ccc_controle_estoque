@@ -3,12 +3,16 @@ import type { Metadata } from 'next';
 import { listProductsWithMetadata } from '@/services/products.service';
 import { ProductsView } from '@/components/products/products-view';
 import { PageLoadingSkeleton } from '@/components/shared/page-header';
+import { connection } from "next/server"
+
 
 export const metadata: Metadata = {
   title: 'Produtos',
 };
 
 async function ProductsContent() {
+  await connection();
+
   const { products, categories, units, suppliers, batchesByProduct } =
     await listProductsWithMetadata();
 

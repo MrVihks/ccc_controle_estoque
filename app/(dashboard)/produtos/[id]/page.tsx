@@ -36,6 +36,7 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
+import { connection } from "next/server"
 
 export const metadata: Metadata = {
   title: 'Detalhes do Produto',
@@ -46,6 +47,7 @@ async function ProductDetailContent({
 }: {
   params: Promise<{ id: string }>;
 }) {
+  await connection();
   const { id } = await params;
   const [{ product, batches, movements }, { thresholds }] = await Promise.all([
     getProductDetails(id),

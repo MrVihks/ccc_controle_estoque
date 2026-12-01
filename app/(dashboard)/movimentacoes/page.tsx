@@ -3,12 +3,15 @@ import type { Metadata } from 'next';
 import { listMovementsPageData } from '@/services/movements.service';
 import { MovementsView } from '@/components/movements/movements-view';
 import { PageLoadingSkeleton } from '@/components/shared/page-header';
+import { connection } from "next/server"
 
 export const metadata: Metadata = {
   title: 'Movimentações',
 };
 
 async function MovementsContent() {
+  await connection();
+
   const {
     movements,
     products,

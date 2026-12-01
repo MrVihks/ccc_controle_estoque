@@ -15,11 +15,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: 'NutriEstoque — Controle de Estoque para Nutricionistas',
-    template: '%s | NutriEstoque',
+    default: 'ECD Estoque — Controle de Estoque para Nutricionistas do Grupo ECD',
+    template: '%s | ECD Estoque',
   },
   description:
-    'Sistema profissional de gestão de estoque, lotes, validades FEFO e movimentações para consultórios e clínicas de nutrição.',
+    'Sistema profissional de gestão de estoque, lotes, validades FEFO e movimentações para o Grupo ECD.',
 };
 
 export default function RootLayout({

@@ -296,10 +296,10 @@ export function SettingsView({
                 </div>
 
                 <div className="space-y-1.5">
-                  <Label htmlFor="prof-clinic">Consultório / Clínica</Label>
+                  <Label htmlFor="prof-clinic">Associação</Label>
                   <Input
                     id="prof-clinic"
-                    placeholder="Nome do espaço ou consultório"
+                    placeholder="Nome da sua associação(CCC, Casa Cajuru, etc...)"
                     {...profileForm.register('clinic_name')}
                   />
                 </div>

@@ -5,12 +5,14 @@ import { listBatchesWithContext } from '@/services/batches.service';
 import { listMovementsPageData } from '@/services/movements.service';
 import { ReportsView } from '@/components/reports/reports-view';
 import { PageLoadingSkeleton } from '@/components/shared/page-header';
+import { connection } from "next/server"
 
 export const metadata: Metadata = {
   title: 'Relatórios',
 };
 
 async function ReportsContent() {
+  await connection();
   const [{ products, categories }, { batches, thresholds }, { movements }] =
     await Promise.all([
       listProductsWithMetadata(),

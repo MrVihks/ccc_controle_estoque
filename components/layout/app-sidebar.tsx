@@ -113,10 +113,10 @@ export function AppShell({
         </div>
         <div className="min-w-0">
           <p className="truncate text-base font-bold tracking-tight text-foreground">
-            NutriEstoque
+            ECD Estoque
           </p>
           <p className="truncate text-[11px] text-muted-foreground">
-            Controle de Estoque
+            Controle de Estoque do ECD
           </p>
         </div>
       </div>

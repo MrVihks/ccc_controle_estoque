@@ -4,12 +4,16 @@ import { listProductsWithMetadata } from '@/services/products.service';
 import { getCurrentUserProfile } from '@/lib/supabase/auth';
 import { StockView } from '@/components/stock/stock-view';
 import { PageLoadingSkeleton } from '@/components/shared/page-header';
+import { connection } from "next/server"
+
 
 export const metadata: Metadata = {
   title: 'Estoque',
 };
 
 async function StockContent() {
+  await connection();
+
   const [{ products, categories, suppliers, batchesByProduct }, { settings }] =
     await Promise.all([listProductsWithMetadata(), getCurrentUserProfile()]);
 
